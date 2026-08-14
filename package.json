@@ -1,0 +1,21 @@
+{
+  "name": "rag-assistant-n8n",
+  "version": "0.1.0",
+  "description": "Assistant RAG sur la documentation n8n et le forum communautaire — ingestion, recherche hybride, citations, evaluation",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "migrer": "node src/migrer.mjs",
+    "ingerer": "node src/ingerer.mjs",
+    "ingerer:test": "node src/ingerer.mjs --limite 40",
+    "decouper:apercu": "node src/decouper.mjs --apercu"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.117.1",
+    "dotenv": "^17.2.3",
+    "gray-matter": "^4.0.3",
+    "js-tiktoken": "^1.0.21",
+    "openai": "^6.7.0",
+    "pg": "^8.16.3"
+  }
+}

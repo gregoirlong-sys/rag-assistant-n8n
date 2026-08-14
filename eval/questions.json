@@ -1,0 +1,199 @@
+{
+  "commentaire": "Jeu de reference pour mesurer la qualite de recuperation. Chaque question porte les URL de documentation qui contiennent reellement la reponse : une recuperation est reussie si l'une d'elles remonte. Les categories servent a voir OU le systeme echoue, pas seulement s'il echoue. 'hors-corpus' n'a pas de source attendue : la bonne reponse est un refus.",
+  "categories": {
+    "identifiant": "la question contient un nom exact de noeud, de variable ou d'option — le plein texte doit exceller, le vectoriel seul echoue souvent",
+    "formulation": "question en langage naturel sans terme technique exact — le vectoriel doit exceller",
+    "francais": "question en francais sur un corpus anglais — teste la recuperation translingue",
+    "hors-corpus": "la documentation ne couvre pas le sujet — le systeme doit refuser de repondre"
+  },
+  "questions": [
+    {
+      "question": "What is the difference between an AI agent and a chain in n8n?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/build/integrate-ai/understand-ai-components/agents-vs-chains/",
+        "https://docs.n8n.io/build/integrate-ai/understand-ai-components/what-agents-do/",
+        "https://docs.n8n.io/build/integrate-ai/understand-ai-components/what-chains-do/"
+      ]
+    },
+    {
+      "question": "How do I use the Loop Over Items node to process items in batches?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.splitinbatches/",
+        "https://docs.n8n.io/build/flow-logic/loop/"
+      ]
+    },
+    {
+      "question": "What does SPLIT_IN_BATCHES do?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.splitinbatches/",
+        "https://docs.n8n.io/build/flow-logic/loop/"
+      ]
+    },
+    {
+      "question": "How can I reference data from a previous node in an expression?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/build/work-with-data/reference-data/reference-previous-nodes/"
+      ]
+    },
+    {
+      "question": "What are the two run modes of the Code node?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/README/",
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/common-issues/"
+      ]
+    },
+    {
+      "question": "My Code node throws an error about the return format. What shape must the data have?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/common-issues/",
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/README/"
+      ]
+    },
+    {
+      "question": "How do I send a custom response back from a webhook?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.respondtowebhook/",
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/common-issues/"
+      ]
+    },
+    {
+      "question": "My webhook works in test mode but not in production. Why?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/common-issues/"
+      ]
+    },
+    {
+      "question": "How do I enable queue mode for scaling n8n?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode/",
+        "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/queue-mode/"
+      ]
+    },
+    {
+      "question": "Which environment variables configure the queue mode workers?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/queue-mode/",
+        "https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode/"
+      ]
+    },
+    {
+      "question": "How do I authenticate an HTTP Request node against an API that needs a bearer token?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/README/",
+        "https://docs.n8n.io/integrations/builtin/credentials/httprequest/",
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/common-issues/"
+      ]
+    },
+    {
+      "question": "How do I format a date inside an expression?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/build/work-with-data/transform-data/expression-reference/datetime/"
+      ]
+    },
+    {
+      "question": "Which string functions are available in expressions?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/build/work-with-data/transform-data/expression-reference/string/"
+      ]
+    },
+    {
+      "question": "How can I retry an execution that failed?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/build/understand-workflows/understand-executions/view-all-executions/",
+        "https://docs.n8n.io/build/understand-workflows/understand-executions/view-executions-for-a-single-workflow/"
+      ]
+    },
+    {
+      "question": "What is a credential overwrite and when is it used?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/administer/manage-credentials/credential-overwrites/"
+      ]
+    },
+    {
+      "question": "How do I route items down different branches depending on a condition?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.if/",
+        "https://docs.n8n.io/build/flow-logic/splitting/"
+      ]
+    },
+    {
+      "question": "How do I build a form that starts a workflow?",
+      "categorie": "identifiant",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.form/"
+      ]
+    },
+    {
+      "question": "How do I add a human approval step to an AI workflow?",
+      "categorie": "formulation",
+      "sources_attendues": [
+        "https://docs.n8n.io/build/integrate-ai/ai-examples/set-a-human-fallback-for-ai-workflows/"
+      ]
+    },
+    {
+      "question": "Comment relancer une exécution qui a échoué ?",
+      "categorie": "francais",
+      "sources_attendues": [
+        "https://docs.n8n.io/build/understand-workflows/understand-executions/view-all-executions/",
+        "https://docs.n8n.io/build/understand-workflows/understand-executions/view-executions-for-a-single-workflow/"
+      ]
+    },
+    {
+      "question": "Comment traiter les éléments par lots pour éviter de dépasser les limites d'une API ?",
+      "categorie": "francais",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.splitinbatches/",
+        "https://docs.n8n.io/build/flow-logic/loop/"
+      ]
+    },
+    {
+      "question": "Quelle est la différence entre un agent IA et une chaîne dans n8n ?",
+      "categorie": "francais",
+      "sources_attendues": [
+        "https://docs.n8n.io/build/integrate-ai/understand-ai-components/agents-vs-chains/",
+        "https://docs.n8n.io/build/integrate-ai/understand-ai-components/what-agents-do/",
+        "https://docs.n8n.io/build/integrate-ai/understand-ai-components/what-chains-do/"
+      ]
+    },
+    {
+      "question": "Comment configurer les identifiants d'un nœud HTTP Request ?",
+      "categorie": "francais",
+      "sources_attendues": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/README/",
+        "https://docs.n8n.io/integrations/builtin/credentials/httprequest/",
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/common-issues/"
+      ]
+    },
+    {
+      "question": "What is n8n's revenue for the 2025 fiscal year?",
+      "categorie": "hors-corpus",
+      "sources_attendues": []
+    },
+    {
+      "question": "Combien coûte une licence n8n Enterprise pour 50 utilisateurs ?",
+      "categorie": "hors-corpus",
+      "sources_attendues": []
+    },
+    {
+      "question": "How do I connect n8n to the Banque de France SEPA settlement API?",
+      "categorie": "hors-corpus",
+      "sources_attendues": []
+    }
+  ]
+}
